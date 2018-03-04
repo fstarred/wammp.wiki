@@ -41,6 +41,11 @@ WAMMP can read streamed radio content online. Hold *Shift key* while pressing pl
 
 ![Podcast][5]
 
+### Audio format
+
+Thanks to [BASS][8] audio library, WAMMP supports many audio formats (AAC,AC3,MPC, and so on).
+Go to [BASS add-ons page][9], download supported library and place the dll on WAMMP root installation folder.
+
 ### Links
 
 *   <https://fstarred.github.io/wammp/>
@@ -54,3 +59,5 @@ WAMMP can read streamed radio content online. Hold *Shift key* while pressing pl
  [5]: https://github.com/fstarred/wammp/blob/master/docs/podcast.jpg?raw=true
  [6]: https://github.com/fstarred/wammp/blob/master/docs/workflow.png?raw=true
  [7]: https://github.com/fstarred/wammp/blob/master/docs/encoder_plugin.jpg?raw=true
+ [8]: http://www.un4seen.com/bass.html
+ [9]: http://www.un4seen.com/bass.html#addons
